@@ -18,6 +18,7 @@ An analysis of the 2025 nyc taxi data, for the NYU Accelerated Certificate in Da
 - [Project Overview](#project-overview)
 - [Repository Structure](#repository-structure)
 - [Data Sources](#data-sources)
+- [Presenations](#presentations)
 - [References](#references)
 
 ## Project Overview
@@ -43,6 +44,12 @@ Our next dataset, which can be seen via (NYC Taxi Zones, 2025, #), contains the 
 
 A final dataset, one created solely within the project, was the ‘trip_data.csv’ set; this set contains all the unique trips within the summer 2025 period. The dataset was made with the purpose of recording the unique trips and if they traveled out of the borough of origin. Limitations were that this dataset was created with particularly summer 2025 data, so outside that period there may be the possibility of trips not being present.
 
+## Presentations
+
+Within the folder `assets/reports/`, two presentation formats are available, those are:
+- DDavid_Rodriguez_C675_ExecSlides.pptx
+- DDavid_Rodriguez_C675_CapstonePaper.pdf
+- DDavid_Rodriguez_C675_CapstoneVideo.mp4
 
 ## References
 
