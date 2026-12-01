@@ -52,5 +52,5 @@ A final dataset, one created solely within the project, was the ‘trip_data.csv
 - NYC Taxi Zones [Data]. (2025, June 9). NYC Open Data. https://data.cityofnewyork.us/Transportation/NYC-Taxi-Zones/8meu-9t5y/about_data
 - Rodriguez, D. (2026). NYU Summer 2025 Yellow Taxi Analysis [Data]. In Summer 2025 Taxi Data. Tableau Public. https://public.tableau.com/app/profile/david.rodriguez1513/viz/NYUSummer2025YellowTaxiAnalysis/NYC
 - Rodriguez, D. (2026, November). nyc_taxi_analysis [GitHub Repository]. GitHub. https://github.com/drod75/nyc_taxi_analysis
-2025 Yellow Taxi Trip Data. (2026, September 29). NYC Open Data. https://data.cityofnewyork.us/Transportation/2025-Yellow-Taxi-Trip-Data/irx2-vgm4/about_data
+- 2025 Yellow Taxi Trip Data. (2026, September 29). NYC Open Data. https://data.cityofnewyork.us/Transportation/2025-Yellow-Taxi-Trip-Data/irx2-vgm4/about_data
 
