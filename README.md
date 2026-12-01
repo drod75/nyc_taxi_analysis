@@ -11,6 +11,7 @@ An analysis of the 2025 nyc taxi data, for the NYU Accelerated Certificate in Da
 [![GitHub Stars](https://img.shields.io/github/stars/drod75/nyc_taxi_analysis?style=flat-square)](https://github.com/drod75/nyc_taxi_analysis/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/drod75/nyc_taxi_analysis?style=flat-square)](https://github.com/drod75/nyc_taxi_analysis/forks)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-David%20Rodriguez-blue?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/david-rodriguez-nyc/)
+[![Email](https://img.shields.io/badge/Email-dr507498@gmail.com-blue)](mailto:dr507498@gmail.com)
 
 ## Table of Contents
 
