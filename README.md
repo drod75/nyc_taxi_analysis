@@ -11,6 +11,7 @@ An analysis of the 2025 nyc taxi data, for the NYU Accelerated Certificate in Da
 [![GitHub Stars](https://img.shields.io/github/stars/drod75/nyc_taxi_analysis?style=flat-square)](https://github.com/drod75/nyc_taxi_analysis/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/drod75/nyc_taxi_analysis?style=flat-square)](https://github.com/drod75/nyc_taxi_analysis/forks)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-David%20Rodriguez-blue?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/david-rodriguez-nyc/)
+[![Email](https://img.shields.io/badge/Email-dr507498@gmail.com-blue)](mailto:dr507498@gmail.com)
 
 ## Table of Contents
 
@@ -53,8 +54,11 @@ Within the folder `assets/reports/`, two presentation formats are available, tho
 
 ## References
 
+- Kavlakoglu, E., & Russi, E. (n.d.). What is XGBoost? IBM. Retrieved November 29, 2026, from https://www.ibm.com/think/topics/xgboost
+- Lewinson, E. (n.d.). A Comprehensive Overview of Regression Evaluation Metrics | NVIDIA Technical Blog. NVIDIA Developer. Retrieved November 29, 2026, from https://developer.nvidia.com/blog/a-comprehensive-overview-of-regression-evaluation-metrics/
 - NYC Taxi & Limousine Commission. (n.d.). nyc.gov. https://www.nyc.gov/site/tlc/about/about-tlc.page
-- NYC Taxi Zones [TLC trip records contain a field corresponding to the location of the pickup or drop-off of the trip called a taxi zone. Taxi Zones are roughly based on NYC Department of City Planning’s Neighborhood Tabulation Areas (NTAs) and are meant to approximate nei]. (2025, June 9). NYC Open Data. https://data.cityofnewyork.us/Transportation/NYC-Taxi-Zones/8meu-9t5y/about_data
-- Rodriguez, D. (2026). capstone_workbook [The dashboard linked to the Capstone Project]. In Summer 2025 Taxi Data. Tableau Public. https://public.tableau.com/app/profile/david.rodriguez1513/viz/capstone_workbook_17949641206260/NYC
-- Rodriguez, D. (2026, November). nyc_taxi_analysis [An analysis of the 2025 nyc taxi data, for the NYU Accelerated Certificate in Data Analytics Capstone Project.]. Github. https://github.com/drod75/nyc_taxi_analysis
-- 2025 Yellow Taxi Trip Data [These records are generated from the trip record submissions made by yellow taxi Technology Service Providers (TSPs). Each row represents a single trip in a yellow taxi. The trip records include fields capturing pick-up and drop-off dates/times, pick-up an]. (2026, September 29). NYC Open Data. https://data.cityofnewyork.us/Transportation/2025-Yellow-Taxi-Trip-Data/irx2-vgm4/about_data
+- NYC Taxi Zones [Data]. (2025, June 9). NYC Open Data. https://data.cityofnewyork.us/Transportation/NYC-Taxi-Zones/8meu-9t5y/about_data
+- Rodriguez, D. (2026). NYU Summer 2025 Yellow Taxi Analysis [Data]. In Summer 2025 Taxi Data. Tableau Public. https://public.tableau.com/app/profile/david.rodriguez1513/viz/NYUSummer2025YellowTaxiAnalysis/NYC
+- Rodriguez, D. (2026, November). nyc_taxi_analysis [GitHub Repository]. GitHub. https://github.com/drod75/nyc_taxi_analysis
+- 2025 Yellow Taxi Trip Data. (2026, September 29). NYC Open Data. https://data.cityofnewyork.us/Transportation/2025-Yellow-Taxi-Trip-Data/irx2-vgm4/about_data
+
